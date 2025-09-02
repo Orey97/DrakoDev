@@ -1,0 +1,5 @@
+{
+  "name": "Full-Stack App Generator",
+  "description": "A web-based tool that uses a structured conversation with the Gemini API to generate a complete, simple full-stack application (React, Node.js, SQLite) from a single natural language description.",
+  "requestFramePermissions": []
+}
